@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Faceless YouTube Launchpad Bootcamp — VAGPE Media</title>
+<meta name="description" content="3-Day Live Faceless YouTube Launchpad Bootcamp by VAGPE Media. June 26–28, 2026. Learn niche, branding, SEO, algorithm & more." />
+<meta property="og:title" content="Faceless YouTube Launchpad Bootcamp — VAGPE Media" />
+<meta property="og:description" content="3-Day Live Bootcamp to launch your Faceless YouTube channel. Jun 26–28, 2026." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --red: #FF0000;
+    --red-dark: #CC0000;
+    --red-dim: rgba(255,0,0,0.12);
+    --bg: #080808;
+    --bg2: #111111;
+    --bg3: #181818;
+    --border: #222222;
+    --border2: #2E2E2E;
+    --text: #FFFFFF;
+    --muted: #999999;
+    --dim: #555555;
+    --font-display: 'Bebas Neue', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --radius: 10px;
+    --radius-sm: 6px;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  /* ── TOP BAR ── */
+  .topbar {
+    background: #000;
+    border-bottom: 1px solid var(--border);
+    padding: 10px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .topbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-display);
+    font-size: 20px;
+    letter-spacing: 1.5px;
+    color: #fff;
+    text-decoration: none;
+  }
+
+  .topbar-brand .yt-icon {
+    background: var(--red);
+    color: #fff;
+    width: 30px;
+    height: 22px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+  }
+
+  .topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .live-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--red);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 20px;
+  }
+
+  .live-dot {
+    width: 6px; height: 6px;
+    background: #fff;
+    border-radius: 50%;
+    animation: blink 1.2s ease-in-out infinite;
+  }
+
+  @keyframes blink {
+    0%,100% { opacity:1; transform:scale(1); }
+    50% { opacity:0.3; transform:scale(0.65); }
+  }
+
+  /* ── HERO ── */
+  .hero {
+    padding: 60px 24px 52px;
+    max-width: 860px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .hero-eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 18px;
+    font-weight: 600;
+  }
+
+  .hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(42px, 8vw, 80px);
+    letter-spacing: 3px;
+    line-height: 1.0;
+    color: #fff;
+    margin-bottom: 10px;
+  }
+
+  .hero-title .accent { color: var(--red); }
+
+  .hero-subtitle {
+    font-size: 15px;
+    color: var(--muted);
+    margin-bottom: 36px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-chips {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--bg2);
+    border: 0.5px solid var(--border2);
+    color: var(--muted);
+    font-size: 12px;
+    padding: 7px 14px;
+    border-radius: 20px;
+  }
+
+  .chip i { color: var(--red); font-size: 14px; }
+
+  .hero-cta-group {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--red);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 13px 28px;
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+    letter-spacing: 0.3px;
+    transition: background 0.15s;
+  }
+
+  .btn-primary:hover { background: var(--red-dark); }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 13px 28px;
+    border-radius: var(--radius-sm);
+    border: 0.5px solid var(--border2);
+    text-decoration: none;
+    transition: border-color 0.15s, background 0.15s;
+  }
+
+  .btn-secondary:hover { border-color: var(--red); background: var(--red-dim); }
+
+  /* ── DIVIDER ── */
+  .divider {
+    border: none;
+    border-top: 0.5px solid var(--border);
+    margin: 0;
+  }
+
+  /* ── SECTION ── */
+  .section {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 52px 24px;
+  }
+
+  .section-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--dim);
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 0.5px;
+    background: var(--border);
+  }
+
+  /* ── DAY CARDS ── */
+  .day-card {
+    background: var(--bg2);
+    border: 0.5px solid var(--border);
+    border-radius: var(--radius);
+    margin-bottom: 14px;
+    overflow: hidden;
+    transition: border-color 0.2s;
+  }
+
+  .day-card:hover { border-color: #333; }
+
+  .day-header {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  .day-num {
+    background: var(--red);
+    color: #fff;
+    font-family: var(--font-display);
+    font-size: 30px;
+    letter-spacing: 1px;
+    width: 76px;
+    min-width: 76px;
+    height: 76px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+
+  .day-num span {
+    font-family: var(--font-body);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.85;
+  }
+
+  .day-meta {
+    flex: 1;
+    padding: 12px 16px;
+    min-width: 0;
+  }
+
+  .day-date {
+    font-size: 13px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 2px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .day-date i { color: var(--red); font-size: 13px; }
+
+  .day-time {
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 3px;
+  }
+
+  .day-time i { color: var(--red); font-size: 13px; }
+
+  .day-tag {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--red);
+  }
+
+  .day-toggle {
+    width: 44px;
+    min-width: 44px;
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dim);
+    font-size: 18px;
+    transition: color 0.2s, transform 0.25s;
+    flex-shrink: 0;
+  }
+
+  .day-card.open .day-toggle { transform: rotate(180deg); color: var(--red); }
+
+  .agenda {
+    border-top: 0.5px solid #1C1C1C;
+    padding: 16px 20px 20px 24px;
+    display: none;
+  }
+
+  .day-card.open .agenda { display: block; }
+
+  .agenda-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 7px 0;
+    border-bottom: 0.5px solid #181818;
+    font-size: 13px;
+    color: #BBBBBB;
+    line-height: 1.5;
+  }
+
+  .agenda-item:last-child { border-bottom: none; }
+
+  .bullet {
+    width: 5px; height: 5px;
+    min-width: 5px;
+    background: var(--red);
+    border-radius: 50%;
+    margin-top: 7px;
+    flex-shrink: 0;
+  }
+
+  /* ── ZOOM SECTION ── */
+  .zoom-card {
+    background: #0D0D0D;
+    border: 0.5px solid #1E2A1E;
+    border-left: 3px solid #00CC44;
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .zoom-icon {
+    width: 44px; height: 44px;
+    background: #003311;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: #00CC44;
+    flex-shrink: 0;
+  }
+
+  .zoom-text { flex: 1; min-width: 180px; }
+
+  .zoom-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #00CC44;
+    font-weight: 700;
+    margin-bottom: 3px;
+  }
+
+  .zoom-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 2px;
+  }
+
+  .zoom-sub {
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .btn-zoom {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #00CC44;
+    color: #000;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+    transition: background 0.15s;
+    white-space: nowrap;
+  }
+
+  .btn-zoom:hover { background: #00AA38; }
+
+  /* ── REGISTER BANNER ── */
+  .register-banner {
+    background: #0F0000;
+    border: 1px solid #2A0000;
+    border-radius: var(--radius);
+    padding: 28px 28px;
+    text-align: center;
+  }
+
+  .register-banner h2 {
+    font-family: var(--font-display);
+    font-size: 32px;
+    letter-spacing: 2px;
+    color: #fff;
+    margin-bottom: 6px;
+  }
+
+  .register-banner p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 22px;
+  }
+
+  /* ── SHARE ── */
+  .share-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 24px;
+    justify-content: center;
+  }
+
+  .share-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: var(--bg2);
+    border: 0.5px solid var(--border2);
+    color: var(--muted);
+    font-size: 12px;
+    font-family: var(--font-body);
+    padding: 9px 16px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+
+  .share-btn:hover { border-color: var(--red); color: #fff; background: var(--red-dim); }
+  .share-btn i { font-size: 15px; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #000;
+    border-top: 0.5px solid var(--border);
+    padding: 20px 24px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--dim);
+  }
+
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--red); }
+
+  /* ── TOAST ── */
+  #toast {
+    position: fixed;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    background: #222;
+    color: #fff;
+    font-size: 13px;
+    padding: 10px 22px;
+    border-radius: 24px;
+    border: 0.5px solid #444;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+    z-index: 9999;
+    white-space: nowrap;
+  }
+
+  #toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 520px) {
+    .hero { padding: 40px 16px 36px; }
+    .section { padding: 36px 16px; }
+    .day-num { width: 62px; min-width: 62px; height: 62px; font-size: 24px; }
+    .day-toggle { width: 36px; min-width: 36px; height: 62px; }
+    .zoom-card { flex-direction: column; align-items: flex-start; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .live-dot { animation: none; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<header class="topbar">
+  <a href="#" class="topbar-brand">
+    <div class="yt-icon"><i class="ti ti-brand-youtube" aria-hidden="true"></i></div>
+    VAGPE MEDIA
+  </a>
+  <div class="topbar-right">
+    <div class="live-pill"><span class="live-dot"></span> Live Bootcamp</div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <p class="hero-eyebrow">3-Day Intensive · June 2026</p>
+  <h1 class="hero-title">Faceless YouTube<br><span class="accent">Launchpad</span><br>Bootcamp</h1>
+  <p class="hero-subtitle">Build, brand, and grow a Faceless YouTube channel from zero — live, hands-on, and step by step.</p>
+  <div class="hero-chips">
+    <div class="chip"><i class="ti ti-calendar" aria-hidden="true"></i> Jun 26–28, 2026</div>
+    <div class="chip"><i class="ti ti-device-laptop" aria-hidden="true"></i> Online · Zoom</div>
+    <div class="chip"><i class="ti ti-clock" aria-hidden="true"></i> 3 Sessions</div>
+    <div class="chip"><i class="ti ti-users" aria-hidden="true"></i> By VAGPE Media</div>
+  </div>
+  <div class="hero-cta-group">
+    <a href="https://www.vagpemedia.in/courses/How-to-Create-Danceing-Videos-by-AI-6933e20a7350ca300a067308" target="_blank" rel="noopener" class="btn-primary">
+      <i class="ti ti-player-play" aria-hidden="true"></i> Register Now
+    </a>
+    <a href="#schedule" class="btn-secondary">
+      <i class="ti ti-calendar-event" aria-hidden="true"></i> View Schedule
+    </a>
+  </div>
+</section>
+
+<hr class="divider" />
+
+<!-- SCHEDULE -->
+<section class="section" id="schedule">
+  <p class="section-label">Full Schedule & Agenda</p>
+
+  <!-- Day 1 -->
+  <div class="day-card open" id="day1">
+    <div class="day-header" onclick="toggleDay('day1')" role="button" aria-expanded="true" aria-controls="agenda1" tabindex="0" onkeydown="if(event.key==='Enter')toggleDay('day1')">
+      <div class="day-num"><span>Day</span>01</div>
+      <div class="day-meta">
+        <div class="day-date"><i class="ti ti-calendar-event" aria-hidden="true"></i>Thursday, 26 June 2026</div>
+        <div class="day-time"><i class="ti ti-clock" aria-hidden="true"></i>7:00 PM – 10:00 PM</div>
+        <div class="day-tag">Session 1 · Foundation</div>
+      </div>
+      <div class="day-toggle"><i class="ti ti-chevron-down" aria-hidden="true"></i></div>
+    </div>
+    <div class="agenda" id="agenda1">
+      <div class="agenda-item"><div class="bullet"></div>Introduction to Faceless YouTube Niche</div>
+      <div class="agenda-item"><div class="bullet"></div>How Does the YouTube Algorithm Work</div>
+      <div class="agenda-item"><div class="bullet"></div>Goal and Niche Clarification</div>
+      <div class="agenda-item"><div class="bullet"></div>YouTube Channel Creation</div>
+      <div class="agenda-item"><div class="bullet"></div>Advanced Settings</div>
+    </div>
+  </div>
+
+  <!-- Day 2 -->
+  <div class="day-card" id="day2">
+    <div class="day-header" onclick="toggleDay('day2')" role="button" aria-expanded="false" aria-controls="agenda2" tabindex="0" onkeydown="if(event.key==='Enter')toggleDay('day2')">
+      <div class="day-num"><span>Day</span>02</div>
+      <div class="day-meta">
+        <div class="day-date"><i class="ti ti-calendar-event" aria-hidden="true"></i>Friday, 27 June 2026</div>
+        <div class="day-time"><i class="ti ti-clock" aria-hidden="true"></i>7:00 PM – 10:00 PM</div>
+        <div class="day-tag">Session 2 · Growth & Content</div>
+      </div>
+      <div class="day-toggle"><i class="ti ti-chevron-down" aria-hidden="true"></i></div>
+    </div>
+    <div class="agenda" id="agenda2">
+      <div class="agenda-item"><div class="bullet"></div>Competitors Identification</div>
+      <div class="agenda-item"><div class="bullet"></div>YouTube Channel Branding</div>
+      <div class="agenda-item"><div class="bullet"></div>YouTube Channel SEO</div>
+      <div class="agenda-item"><div class="bullet"></div>Content System & Video Concept Mastery + YouTube Algorithm</div>
+      <div class="agenda-item"><div class="bullet"></div>How to Identify Content</div>
+      <div class="agenda-item"><div class="bullet"></div>Category of Content (ECG)</div>
+      <div class="agenda-item"><div class="bullet"></div>Video Structure</div>
+      <div class="agenda-item"><div class="bullet"></div>YouTube Algorithm — 4 Core Systems</div>
+      <div class="agenda-item"><div class="bullet"></div>How Important are the First 48 Hours?</div>
+      <div class="agenda-item"><div class="bullet"></div>Traffic Sources</div>
+    </div>
+  </div>
+
+  <!-- Day 3 -->
+  <div class="day-card" id="day3">
+    <div class="day-header" onclick="toggleDay('day3')" role="button" aria-expanded="false" aria-controls="agenda3" tabindex="0" onkeydown="if(event.key==='Enter')toggleDay('day3')">
+      <div class="day-num"><span>Day</span>03</div>
+      <div class="day-meta">
+        <div class="day-date"><i class="ti ti-calendar-event" aria-hidden="true"></i>Saturday, 28 June 2026</div>
+        <div class="day-time"><i class="ti ti-clock" aria-hidden="true"></i>10:00 AM – 1:00 PM</div>
+        <div class="day-tag">Session 3 · Upload & SEO Mastery</div>
+      </div>
+      <div class="day-toggle"><i class="ti ti-chevron-down" aria-hidden="true"></i></div>
+    </div>
+    <div class="agenda" id="agenda3">
+      <div class="agenda-item"><div class="bullet"></div>How to Upload a Video the Right Way & YouTube SEO</div>
+      <div class="agenda-item"><div class="bullet"></div>How to Identify Meta Keywords for Your Topic</div>
+      <div class="agenda-item"><div class="bullet"></div>How to Write a Title</div>
+      <div class="agenda-item"><div class="bullet"></div>How to Write a Description</div>
+      <div class="agenda-item"><div class="bullet"></div>Playlists & Their Importance</div>
+      <div class="agenda-item"><div class="bullet"></div>Role and Importance of Tags</div>
+      <div class="agenda-item"><div class="bullet"></div>Subtitles & Auto-Dubbing</div>
+      <div class="agenda-item"><div class="bullet"></div>Info Cards & End Screens</div>
+      <div class="agenda-item"><div class="bullet"></div>Publishing Options & When to Schedule Your Video</div>
+      <div class="agenda-item"><div class="bullet"></div>Create a Micro Film — VAGPE Media's Pixar 3D App</div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider" />
+
+<!-- ZOOM LINK -->
+<section class="section">
+  <p class="section-label">Join on Zoom</p>
+  <div class="zoom-card">
+    <div class="zoom-icon"><i class="ti ti-video" aria-hidden="true"></i></div>
+    <div class="zoom-text">
+      <div class="zoom-label">Zoom Link · Same for All 3 Sessions</div>
+      <div class="zoom-title">Faceless YouTube Launchpad Bootcamp</div>
+      <div class="zoom-sub">Register once — join all three sessions</div>
+    </div>
+    <a href="https://us06web.zoom.us/meeting/register/M9YOLNNMTlKs4QLdMGdKIw" target="_blank" rel="noopener" class="btn-zoom">
+      <i class="ti ti-video" aria-hidden="true"></i> Join Zoom
+    </a>
+  </div>
+</section>
+
+<hr class="divider" />
+
+<!-- REGISTER -->
+<section class="section">
+  <div class="register-banner">
+    <h2>Seats Are Limited</h2>
+    <p>Free your face. Build your channel. Grow on autopilot.</p>
+    <a href="https://www.vagpemedia.in/courses/How-to-Create-Danceing-Videos-by-AI-6933e20a7350ca300a067308" target="_blank" rel="noopener" class="btn-primary" style="font-size:15px; padding:14px 32px;">
+      <i class="ti ti-player-play" aria-hidden="true"></i> Register Now
+    </a>
+    <div class="share-row">
+      <button class="share-btn" onclick="copyLink()"><i class="ti ti-copy" aria-hidden="true"></i> Copy Link</button>
+      <button class="share-btn" onclick="shareWA()"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i> WhatsApp</button>
+      <button class="share-btn" onclick="shareLI()"><i class="ti ti-brand-linkedin" aria-hidden="true"></i> LinkedIn</button>
+      <button class="share-btn" onclick="shareFB()"><i class="ti ti-brand-facebook" aria-hidden="true"></i> Facebook</button>
+      <button class="share-btn" onclick="nativeShare()"><i class="ti ti-share" aria-hidden="true"></i> Share</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 <a href="https://www.vagpemedia.in" target="_blank" rel="noopener">VAGPE Media</a> · All rights reserved</p>
+  <p style="margin-top:6px;">Questions? Reach us at <a href="https://www.vagpemedia.in" target="_blank" rel="noopener">vagpemedia.in</a></p>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  function toggleDay(id) {
+    var card = document.getElementById(id);
+    var isOpen = card.classList.contains('open');
+    card.classList.toggle('open', !isOpen);
+    var header = card.querySelector('.day-header');
+    header.setAttribute('aria-expanded', String(!isOpen));
+  }
+
+  var pageUrl = window.location.href;
+  var regUrl  = 'https://www.vagpemedia.in/courses/How-to-Create-Danceing-Videos-by-AI-6933e20a7350ca300a067308';
+  var zoomUrl = 'https://us06web.zoom.us/meeting/register/M9YOLNNMTlKs4QLdMGdKIw';
+
+  var shareText = '🎬 3-Day Faceless YouTube Launchpad Bootcamp by VAGPE Media!\n\n📅 Jun 26–28, 2026\n⏰ 7 PM–10 PM (Days 1 & 2) | 10 AM–1 PM (Day 3)\n\n🔗 Zoom (all sessions): ' + zoomUrl + '\n\n🎟️ Register: ' + regUrl;
+
+  function copyLink() {
+    navigator.clipboard.writeText(pageUrl).then(function() { showToast('Page link copied!'); });
+  }
+
+  function shareWA() {
+    window.open('https://wa.me/?text=' + encodeURIComponent(shareText), '_blank');
+  }
+
+  function shareLI() {
+    window.open('https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(pageUrl), '_blank');
+  }
+
+  function shareFB() {
+    window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(pageUrl), '_blank');
+  }
+
+  function nativeShare() {
+    if (navigator.share) {
+      navigator.share({
+        title: '3-Day Faceless YouTube Launchpad Bootcamp',
+        text: '🎬 Join the VAGPE Media Bootcamp — Jun 26–28, 2026!',
+        url: pageUrl
+      });
+    } else {
+      copyLink();
+    }
+  }
+
+  function showToast(msg) {
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(function() { t.classList.remove('show'); }, 2200);
+  }
+</script>
+</body>
+</html>
